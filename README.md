@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/birds-forecast/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/birds-forecast)
+
 # birds-forecast
 
 The sanctuary layout an observation in [Birds](https://birds.app) by [Jules](https://x.com/nicedayJules) and [Mungi](https://x.com/mungimungimungi) will produce, computed one block before it is included, plus a check against the chain and the simulations behind the cost figures in [the write-up](https://thebenmeadows.com/blog/birds-planner/). [Birds Planner](https://thebenmeadows.com/experiments/birds/) is the same forecast in a web page.
